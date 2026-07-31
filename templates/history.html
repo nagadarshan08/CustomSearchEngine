@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Search History</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="logo">
+
+📜 Search History
+
+</h1>
+
+<table>
+
+<tr>
+
+<th>Keyword</th>
+
+<th>Date & Time</th>
+
+</tr>
+
+{% for item in history %}
+
+<tr>
+
+<td>
+
+{{ item[0] }}
+
+</td>
+
+<td>
+
+{{ item[1] }}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">⬅ Home</a>
+
+</div>
+
+</body>
+
+</html>

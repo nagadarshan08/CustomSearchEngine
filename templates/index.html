@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Search Engine</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="logo">
+        🔍 Custom Search Engine
+    </h1>
+
+    <p class="subtitle">
+        Search the web using your own Python Search Engine
+    </p>
+
+    <form action="/search" method="GET">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                name="q"
+                placeholder="Search anything..."
+                required>
+
+            <button type="submit">
+                Search
+            </button>
+
+        </div>
+
+    </form>
+
+    <div class="menu">
+
+        <a href="/history">Search History</a>
+
+        <a href="/about">About</a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
